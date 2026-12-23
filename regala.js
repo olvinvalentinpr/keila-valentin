@@ -38,9 +38,8 @@ var SERVICIOS = [                   // Mismo catálogo que Code.gs (el precio qu
   $('servicios').innerHTML = SERVICIOS.map(function (s) {
     return '<label class="r-serv"><input type="radio" name="servicio" value="' + s.id + '" required>' +
       '<span class="r-serv-t"><span class="dur">' + s.dur + '</span><span class="r-nombre">' + s.nombre + '</span>' +
-      '<span class="r-precio"><b>$' + s.precio + '</b> <s aria-label="Precio regular ' + s.regular + ' dólares">$' + s.regular + '</s></span>' +
       '<span class="r-para">' + s.para + '</span><span class="r-desc">' + s.desc + '</span>' +
-      '<span class="r-incl">Incluye el traslado</span></span></label>';
+      '<span class="r-precio"><b>$' + s.precio + '</b> <s aria-label="Precio regular ' + s.regular + ' dólares">$' + s.regular + '</s></span></span></label>';
   }).join('');
 
   // Si llegan con ?servicio=facial-esencial, lo dejamos marcado.
