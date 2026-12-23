@@ -24,6 +24,7 @@ input:focus,textarea:focus{outline:3px solid #bc9b57;outline-offset:1px;border-c
 .r-opciones{display:flex;flex-wrap:wrap;gap:12px}
 .r-op{display:flex;align-items:center;gap:10px;padding:12px 18px;background:var(--marfil);border-radius:4px;cursor:pointer}
 .r-op input{width:20px;height:20px;accent-color:var(--verde)}
+.r-ayuda{margin:10px 0 0;font-size:14px;color:var(--salvia)}
 .r-miel{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .r-enviar{border-top:1px solid #123e3a33;padding-top:30px}
 .r-total{font:24px/1.4 Georgia,serif;margin-bottom:10px}.r-total b{font-size:30px}

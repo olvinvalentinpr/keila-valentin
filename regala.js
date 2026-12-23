@@ -91,7 +91,8 @@ var SERVICIOS = [                   // Mismo catálogo que Code.gs (el precio qu
     ev.preventDefault();
     var f = new FormData(forma), d = {};
     ['servicio', 'comprador_nombre', 'comprador_email', 'comprador_telefono', 'recipiente_nombre',
-      'recipiente_email', 'mensaje', 'entregar_a', 'sitio_web'].forEach(function (k) { d[k] = String(f.get(k) || '').trim(); });
+      'recipiente_email', 'mensaje', 'entregar_a', 'idioma', 'sitio_web'].forEach(function (k) { d[k] = String(f.get(k) || '').trim(); });
+    if (d.idioma !== 'en') d.idioma = 'es';
     var mal = validar(d);
     if (mal) {
       $('error').textContent = mal[1];
