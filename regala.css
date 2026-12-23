@@ -8,6 +8,7 @@ fieldset{border:0;margin:0 0 54px;padding:0;min-width:0}legend{padding:0;margin-
 .r-servicios{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .r-serv{position:relative;cursor:pointer}.r-serv input{position:absolute;opacity:0;inset:0;cursor:pointer}
 .r-serv-t{display:flex;flex-direction:column;height:100%;padding:20px 20px 18px;background:var(--marfil);border:2px solid transparent;border-radius:6px;transition:border-color .2s}
+.r-para{display:block;margin-top:10px;font-size:14px;font-weight:600;color:var(--verde);line-height:1.4}.r-desc{display:block;margin:4px 0 10px;font-size:13.5px;color:#516f65;line-height:1.45}
 .r-serv:hover .r-serv-t{border-color:#516f6566}
 .r-serv input:checked+.r-serv-t{border-color:var(--verde);background:#fff;box-shadow:0 6px 20px #123e3a1f}
 .r-serv input:focus-visible+.r-serv-t{outline:3px solid #bc9b57;outline-offset:3px}

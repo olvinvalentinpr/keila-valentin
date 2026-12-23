@@ -8,12 +8,12 @@ var APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbx_v_xk-BTmCAf3gv
 var ATH_NUMERO = '939-239-2722';      // POR CONFIRMAR: número de ATH Móvil de Keila (igual que en Code.gs)
 var VIGENCIA_MESES = 12;            // DECISIÓN PENDIENTE (12 o 60). Mismo valor en Code.gs y generar_certificado.py
 var SERVICIOS = [                   // Mismo catálogo que Code.gs (el precio que vale es el del servidor)
-  { id: 'facial-esencial', nombre: 'Facial Esencial', dur: '60 min', precio: 60, regular: 70 },
-  { id: 'limpieza-facial-profunda', nombre: 'Limpieza Facial Profunda', dur: '60 min', precio: 70, regular: 80 },
-  { id: 'limpieza-profunda-espalda', nombre: 'Limpieza Profunda de Espalda', dur: '60 min', precio: 70, regular: 80 },
-  { id: 'ritual-corporal', nombre: 'Ritual Corporal', dur: '90 min', precio: 85, regular: 95 },
-  { id: 'rostro-y-espalda', nombre: 'Paquete Rostro + Espalda', dur: '2 horas', precio: 120, regular: 140 },
-  { id: 'cuidado-compartido', nombre: 'Cuidado Compartido (2 personas)', dur: '2 horas', precio: 110, regular: 130 }
+  { id: 'facial-esencial', nombre: 'Facial Esencial', dur: '60 min', precio: 60, regular: 70, para: 'Para mantener la piel limpia, fresca e hidratada, o si es su primer facial.', desc: 'Limpieza, exfoliación escogida para su piel, mascarilla e hidratación.' },
+  { id: 'limpieza-facial-profunda', nombre: 'Limpieza Facial Profunda', dur: '60 min', precio: 70, regular: 80, para: 'Para poros tapados, puntos negros y piel que se siente cargada.', desc: 'Limpieza, exfoliación, mascarilla e hidratación, con extracciones según la evaluación. Vapor y altafrecuencia cuando la piel lo necesite.' },
+  { id: 'limpieza-profunda-espalda', nombre: 'Limpieza Profunda de Espalda', dur: '60 min', precio: 70, regular: 80, para: 'Para esa área que uno no alcanza a cuidar solo.', desc: 'Limpieza, exfoliación y vapor, con extracciones cuando procedan, mascarilla e hidratación.' },
+  { id: 'ritual-corporal', nombre: 'Ritual Corporal', dur: '90 min', precio: 85, regular: 95, para: 'Para la piel reseca, o para dedicarse un rato completo.', desc: 'Exfoliación superficial de cuerpo completo, retiro cuidadoso del producto e hidratación.' },
+  { id: 'rostro-y-espalda', nombre: 'Paquete Rostro + Espalda', dur: '2 horas', precio: 120, regular: 140, para: 'El cuidado completo en una sola visita.', desc: 'Facial Esencial y Limpieza Profunda de Espalda en la misma visita.' },
+  { id: 'cuidado-compartido', nombre: 'Cuidado Compartido (2 personas)', dur: '2 horas', precio: 110, regular: 130, para: 'Para regalarle a dos personas que viven juntas.', desc: 'Dos Faciales Esenciales, uno después del otro, en la misma casa. Con su mamá, su pareja o su mejor amiga.' }
 ];
 // =========================================================
 
@@ -39,6 +39,7 @@ var SERVICIOS = [                   // Mismo catálogo que Code.gs (el precio qu
     return '<label class="r-serv"><input type="radio" name="servicio" value="' + s.id + '" required>' +
       '<span class="r-serv-t"><span class="dur">' + s.dur + '</span><span class="r-nombre">' + s.nombre + '</span>' +
       '<span class="r-precio"><b>$' + s.precio + '</b> <s aria-label="Precio regular ' + s.regular + ' dólares">$' + s.regular + '</s></span>' +
+      '<span class="r-para">' + s.para + '</span><span class="r-desc">' + s.desc + '</span>' +
       '<span class="r-incl">Incluye el traslado</span></span></label>';
   }).join('');
 
